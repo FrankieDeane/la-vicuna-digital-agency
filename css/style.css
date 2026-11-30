@@ -1859,3 +1859,31 @@ footer .au-credits{display:block}
   #au-report .au-table th{white-space:normal}
   html,body{background:#fff!important}
 }
+
+/* ---- Botón flotante de WhatsApp (todas las páginas) ---------------------- */
+.wa-float{
+  position:fixed;right:22px;bottom:22px;z-index:650;
+  display:flex;align-items:center;gap:10px;
+  height:60px;padding:0 22px 0 16px;border-radius:30px;
+  background:#25D366;color:#fff;text-decoration:none;
+  font-weight:700;font-size:15px;letter-spacing:.2px;
+  box-shadow:0 10px 30px rgba(0,0,0,.35),0 0 0 0 rgba(37,211,102,.55);
+  animation:wa-pulse 2.6s ease-out infinite;
+  transition:transform .2s ease,background .2s ease;
+}
+.wa-float:hover,.wa-float:focus-visible{background:#1ebe5b;transform:translateY(-2px);color:#fff}
+.wa-float svg{flex:none}
+@keyframes wa-pulse{
+  0%{box-shadow:0 10px 30px rgba(0,0,0,.35),0 0 0 0 rgba(37,211,102,.55)}
+  70%{box-shadow:0 10px 30px rgba(0,0,0,.35),0 0 0 16px rgba(37,211,102,0)}
+  100%{box-shadow:0 10px 30px rgba(0,0,0,.35),0 0 0 0 rgba(37,211,102,0)}
+}
+@media (max-width:640px){
+  .wa-float{right:16px;bottom:16px;width:60px;padding:0;justify-content:center}
+  .wa-float .wa-label{display:none}
+}
+@media (prefers-reduced-motion:reduce){.wa-float{animation:none}}
+/* Con la barra de cookies abierta, el botón sube para no taparla */
+.cookie-bar:not([hidden]) ~ .wa-float{bottom:110px}
+@media (max-width:640px){.cookie-bar:not([hidden]) ~ .wa-float{bottom:200px}}
+@media print{.wa-float{display:none}}
