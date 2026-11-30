@@ -140,6 +140,32 @@
     }
   });
 
+  /* ---- Menú: abrir el preview de un servicio sin salir de la página ------ */
+  function openService(num) {
+    var item = Array.prototype.filter.call(document.querySelectorAll('.svc-item'), function (li) {
+      var n = li.querySelector('.svc-num');
+      return n && n.textContent.trim() === num;
+    })[0];
+    if (!item) return;
+    if (svcScatter) {
+      document.dispatchEvent(new CustomEvent('svc:open', { detail: item }));
+      return;
+    }
+    if (!item.classList.contains('open')) item.querySelector('.svc-trigger').click();
+    setTimeout(function () {
+      item.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'start' });
+    }, 60);
+  }
+  document.querySelectorAll('[data-svc]').forEach(function (link) {
+    link.addEventListener('click', function (e) {
+      e.preventDefault();
+      var section = document.getElementById('servicios');
+      if (svcScatter && section) section.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth' });
+      openService(link.getAttribute('data-svc'));
+      if (document.activeElement) document.activeElement.blur(); // cierra el desplegable del menú
+    });
+  });
+
   /* ---- Servicios: campo flotante (deriva libre + rebote en bordes) ------- */
   (function initScatter() {
     if (!svcScatter) return;
@@ -278,6 +304,12 @@
         window.addEventListener('pointermove', onMove);
         window.addEventListener('pointerup', onUp);
       });
+    });
+
+    // Desde el menú del header: abrir el panel del servicio pedido
+    document.addEventListener('svc:open', function (e) {
+      var it = items.filter(function (x) { return x.el === e.detail; })[0];
+      if (it) openOverlay(it);
     });
 
     measure(); seed();
