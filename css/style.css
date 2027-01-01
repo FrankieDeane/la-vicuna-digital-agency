@@ -1553,6 +1553,7 @@ footer .wrap{
 header nav .nav-menu a{padding:9px 18px;color:#D9D7D4;opacity:.75;white-space:nowrap}
 header nav .nav-menu a::after{display:none}
 header nav .nav-menu a:hover,header nav .nav-menu a:focus-visible{opacity:1;color:var(--accent);background:rgba(127,174,147,.08)}
+header nav .nav-menu .nav-item{padding:9px 18px;color:#D9D7D4;opacity:.6;white-space:nowrap;font-family:var(--mono);font-size:12px;letter-spacing:.16em;text-transform:uppercase;cursor:default} /* servicios solo informativos: no linkean */
 header nav .nav-menu .nav-hot{color:#7FAE93;opacity:1;border-top:1px solid rgba(217,215,212,.12);margin-top:4px}
 @media (hover:none){.nav-menu{display:none}}
 
@@ -1859,3 +1860,4 @@ footer .au-credits{display:block}
   #au-report .au-table th{white-space:normal}
   html,body{background:#fff!important}
 }
+

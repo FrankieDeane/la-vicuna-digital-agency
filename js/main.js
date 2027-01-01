@@ -280,6 +280,12 @@
       });
     });
 
+    // Desde el menú del header: abrir el panel del servicio pedido
+    document.addEventListener('svc:open', function (e) {
+      var it = items.filter(function (x) { return x.el === e.detail; })[0];
+      if (it) openOverlay(it);
+    });
+
     measure(); seed();
     window.addEventListener('resize', measure);
 

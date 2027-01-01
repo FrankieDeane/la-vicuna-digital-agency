@@ -42,7 +42,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus&family=Hanken+Grotesk:wght@400;600&family=Spline+Sans+Mono&display=swap">
-<link rel="stylesheet" href="/css/style.css?v=30">
+<link rel="stylesheet" href="/css/style.css?v=37">
 
 <script type="application/ld+json">
 {
@@ -83,7 +83,16 @@
   </a>
   <nav aria-label="Main">
     <a href="#nosotros" data-es="Nosotros" data-en="About">About</a>
-    <a href="#servicios" data-es="Servicios" data-en="Services">Services</a>
+    <div class="nav-drop">
+      <a aria-haspopup="true" href="#servicios" data-es="Servicios" data-en="Services">Services</a>
+      <div class="nav-menu">
+        <span class="nav-item">SEO</span>
+        <span class="nav-item">Paid Media</span>
+        <span class="nav-item">Social Media</span>
+        <span class="nav-item">Web development</span>
+        <a href="/en/automations/" class="nav-hot">Automated reports</a>
+      </div>
+    </div>
     <a href="#trabajos" data-es="Trabajos" data-en="Work">Work</a>
     <a href="#contacto" data-es="Contacto" data-en="Contact">Contact</a>
   </nav>
@@ -487,14 +496,6 @@
           </div>
         </li>
       </ul>
-      <nav class="svc-pages rv" aria-label="Services in detail">
-        <span class="mono" data-es="Cada servicio en detalle" data-en="Each service in detail">Each service in detail</span>
-        <a href="/en/services/seo/">SEO</a>
-        <a href="/en/services/paid-media/">Google Ads &amp; Meta Ads</a>
-        <a href="/en/services/social-media/">Social Media</a>
-        <a href="/en/services/web-development/" data-es="Desarrollo web" data-en="Web development">Web development</a>
-        <a href="/en/automations/" data-es="Reportes automatizados" data-en="Automated reports">Automated reports</a>
-      </nav>
     </div>
   </section>
 
@@ -596,8 +597,6 @@
             <img src="/assets/img/sliabh-mapas-3d-areas.webp" width="1332" height="603" loading="lazy" decoding="async" alt="Sliabh Maps section: a 3D protected area (Patagonian forest and steppe) next to the Bariloche trails">
             <figcaption class="mono" data-es="Mapas y senderos renderizados en 3D en la plataforma Sliabh" data-en="3D-rendered maps and trails on the Sliabh platform">3D-rendered maps and trails on the Sliabh platform</figcaption>
           </figure>
-
-          <a class="case-more mono" href="/en/cases/sliabh/" data-es="Leer el caso completo →" data-en="Read the full case →">Read the full case →</a>
           <button class="case-close mono" type="button" data-es="Cerrar ✕" data-en="Close ✕">Close ✕</button>
         </div>
       </div>
@@ -643,8 +642,6 @@
             <img src="/assets/img/hmsa-tl-campo-argentino.webp" width="1920" height="1080" loading="lazy" decoding="async" alt="T-L pivot irrigating pasture with cattle grazing nearby">
             <figcaption class="mono" data-es="Equipos de riego por pivote T-L representados por HMSA" data-en="T-L centre-pivot irrigation systems distributed by HMSA">T-L centre-pivot irrigation systems distributed by HMSA</figcaption>
           </figure>
-
-          <a class="case-more mono" href="/en/cases/t-l-irrigation-hmsa/" data-es="Leer el caso completo →" data-en="Read the full case →">Read the full case →</a>
           <button class="case-close mono" type="button" data-es="Cerrar ✕" data-en="Close ✕">Close ✕</button>
         </div>
       </div>
@@ -707,22 +704,17 @@
   </div>
 </div>
 
+
 <footer>
   <div class="wrap">
-    <span>© 2026 La Vicuña Digital Agency</span>
+    <span>© 2027 La Vicuña Digital Agency</span>
     <nav class="foot-nav" aria-label="Site">
-      <a href="/en/services/seo/">SEO</a>
-      <a href="/en/services/paid-media/">Paid Media</a>
-      <a href="/en/services/social-media/">Social Media</a>
-      <a href="/en/services/web-development/">Web development</a>
       <a href="/en/automations/">Automated reports</a>
-      <a href="/en/cases/sliabh/">Sliabh case</a>
-      <a href="/en/cases/t-l-irrigation-hmsa/">T-L / HMSA case</a>
     </nav>
     <span class="credit" data-es="Una idea de Francisco Deane" data-en="An idea of Francisco Deane">An idea of Francisco Deane</span>
   </div>
 </footer>
 
-<script src="/js/main.js?v=28" defer></script>
+<script src="/js/main.js?v=29" defer></script>
 </body>
 </html>

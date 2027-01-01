@@ -11,6 +11,25 @@
 [functions."tnf-ml-diario"]
   schedule = "*/15 12-14 * * *"
 
+# Sitio de un solo scroll: las páginas de servicios y casos ya no existen.
+# Las URLs viejas (indexadas o compartidas) llevan a su sección del home.
+[[redirects]]
+  from   = "/servicios/*"
+  to     = "/#servicios"
+  status = 301
+[[redirects]]
+  from   = "/casos/*"
+  to     = "/#clientes"
+  status = 301
+[[redirects]]
+  from   = "/en/services/*"
+  to     = "/en/#servicios"
+  status = 301
+[[redirects]]
+  from   = "/en/cases/*"
+  to     = "/en/#clientes"
+  status = 301
+
 # El código de las funciones y las herramientas internas no se sirven como archivos
 [[redirects]]
   from   = "/netlify/*"
